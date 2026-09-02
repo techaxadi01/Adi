@@ -1,0 +1,65 @@
+M1. Percentage Class 1  
+M2. Percentage Class 2  
+M3. Percentage Class 3  
+M4. Ratio And Proportion Class 1  
+M5. Ratio And Proportion Class 2  
+M6. Percentage Worksheet Solution  
+M7. Number System Class 1  
+M8. Number System Class 2  
+M9. Number System Class 3  
+M10. Doubt class- number system  
+M11. Number System Class 4  
+M12. Number System Class 5  
+M13. Number System Class 6  
+M14. Simple Interest Class 1  
+M15. Simple Interest Class 2  
+M16. Speed, Distance And Time  
+M17. Speed, Distance And Time Class 2  
+M18. Speed, Distance And Time Class 3  
+M19. Speed, Distance And Time Class 4  
+M20. Boat and streams 1 + weekend ka waar- Math doubts  
+M21. Boat And Stream Class 2  
+M22. Doubt Class - SDT + Boat & Streams  
+M23. Time And Work Class 1  
+M24. Time And Work Class 02  
+M25. Time And Work Class 3  
+M26. Time And Work Class 4  
+M27. Time And Work Class 5  
+M28. Pipe And Cistern Class 1  
+M29. Time And Work Doubt Class  
+M30. Height And Distance  
+M31. Height And Distance Class 2  
+M32. Height And Distance Class 3  
+M33. Area And Perimeter Class 1  
+M34. Area And Perimeter Class 2  
+M35. Mensuration Class 1  
+M36. Mensuration Class 2  
+M37. Volume And Surface Area Class 1  
+M38. Volume And Surface Area Class 2  
+M39. Probability Class 1  
+M40. Probability Class 2  
+M41. Probability Class 3  
+M42. Power And Exponents  
+M43. Statistics Class 1  
+M44. Statistics Class 2  
+M45. Average  
+M46. LCM & HCF Class 1  
+M47. Average + LCM & HCF Doubt Class  
+M48. Partnership  
+M49. Partnership + Power And Exponents Doubt Class  
+M50. Profit And Loss Class 1  
+M51. Profit And Loss Class 2  
+M52. Profit And Loss Class 3  
+M53. Percentage Class 1  
+M54. Percentage Class 2  
+M55. Percentage Class 3  
+M56. Ratio  
+M57. Mixture And Alliagation  
+M58. Mixture And Alliagation 2  
+M59. Simple Interest  
+M60. SI + CI  
+M61. Compound Interest  
+M62. Number System  
+M63. Number System 2  
+M64. Number System - No. Of Zeros  
+M65. Number System - Fraction & Bar
